@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+pytesseract
+Pillow
+numpy
+faiss-cpu
+sentence-transformers
+transformers
+torch
+tqdm
